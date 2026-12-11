@@ -1,0 +1,8 @@
+{
+  "dim": 3,
+  "items": [
+    {"vector": [1.0, 0.0, 0.0], "evidence_id": "ev-device-001", "label": "设备"},
+    {"vector": [0.99, 0.01, 0.0], "evidence_id": "ev-device-002", "label": "设备"},
+    {"vector": [0.0, 1.0, 0.0], "evidence_id": "ev-device-003", "label": "设备状态"}
+  ]
+}
